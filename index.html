@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Computer Information Systems</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .content {
+            width: 80%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        li {
+            margin: 8px;
+        }
+
+        button {
+            padding: 8px 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Computer Information Systems</h1>
+        <p>CIS Department</p>
+    </header>
+
+    <div class="content">
+
+        <h2>About CIS</h2>
+
+        <p>
+            Computer Information Systems is a major that combines
+            computer technology and business information systems.
+        </p>
+
+        <p>
+            CIS students learn how to develop, manage and use
+            information systems to solve problems in organizations.
+        </p>
+
+
+        <h2>CIS Courses</h2>
+
+        <ul>
+            <li>Programming</li>
+            <li>Database Systems</li>
+            <li>Web Development</li>
+            <li>Systems Analysis</li>
+            <li>Computer Networks</li>
+        </ul>
+
+
+        <h2>Skills</h2>
+
+        <p>
+            Students in CIS learn programming, database management,
+            web development, problem solving and systems analysis.
+        </p>
+
+
+        <h2>Career Opportunities</h2>
+
+        <ul>
+            <li>Web Developer</li>
+            <li>Database Administrator</li>
+            <li>Systems Analyst</li>
+            <li>IT Specialist</li>
+        </ul>
+
+
+        <h2>Student Information</h2>
+
+        <input type="text" id="name" placeholder="Student Name">
+
+        <input type="text" id="id" placeholder="Student ID">
+
+        <button onclick="showStudent()">Submit</button>
+
+        <p id="result"></p>
+
+    </div>
+
+
+    <script>
+
+        function showStudent() {
+
+            var name = document.getElementById("name").value;
+            var id = document.getElementById("id").value;
+
+            if (name == "" || id == "") {
+
+                document.getElementById("result").innerHTML =
+                    "Please enter your information.";
+
+            } else {
+
+                document.getElementById("result").innerHTML =
+                    "Student: " + name +
+                    "<br>Student ID: " + id;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
